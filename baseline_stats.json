@@ -1,0 +1,70 @@
+{
+    "memory_growth_rate": {
+        "median": 29.275678084169826,
+        "iqr": 406.8154029517124
+    },
+    "restart_flag": {
+        "median": 0.0,
+        "iqr": 1.0
+    },
+    "memory_pressure": {
+        "median": 0.11192423773963779,
+        "iqr": 0.0013324509903345494
+    },
+    "cpu_ratio": {
+        "median": 0.0,
+        "iqr": 0.05885506604391277
+    },
+    "failure_streak": {
+        "median": 0.0,
+        "iqr": 1.0
+    },
+    "latency_p95": {
+        "median": 0.0122251809875,
+        "iqr": 0.0007598220427083337
+    },
+    "latency_std": {
+        "median": 0.0005424943873608917,
+        "iqr": 0.00028817128901564577
+    },
+    "error_rate": {
+        "median": 0.0,
+        "iqr": 1.0
+    },
+    "cpu_usage_rate": {
+        "median": 0.005887055003578576,
+        "iqr": 0.00012904965986877508
+    },
+    "memory_usage": {
+        "median": 79561099.2152381,
+        "iqr": 87603.80524644256
+    },
+    "net_throughput": {
+        "median": 234.91000769187377,
+        "iqr": 0.6829762000718915
+    },
+    "disk_io_rate": {
+        "median": 0.0026115833333332926,
+        "iqr": 0.00014108333333333204
+    },
+    "node_cpu_total": {
+        "median": 0.12406786458333502,
+        "iqr": 3.4661458333584694e-05
+    },
+    "container_memory_usage_bytes": {
+        "median": 79549303.46666667,
+        "iqr": 134912.0
+    },
+    "container_start_time_seconds": {
+        "median": 1774277430.0,
+        "iqr": 1.0
+    },
+    "probe_success": {
+        "median": 1.0,
+        "iqr": 1.0
+    },
+    "node_memory_MemAvailable_bytes": {
+        "median": 711009382.4,
+        "iqr": 8502118.399999976
+    }
+}
